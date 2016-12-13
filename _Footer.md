@@ -1,0 +1,1 @@
+![Europe & Scotland - European Regional Development Fund Investing in a Smart, Sustainable and Inclusive Future](https://github.com/ScottishCities/opendatastandards/blob/master/media/8th_city_logos.jpg)
