@@ -1,0 +1,1 @@
+_placeholder page for events information_
