@@ -1,5 +1,5 @@
 
-This is a set of notes to inform the work on proposing a set of data standards for the Smart Cities project
+This is a set of notes to inform the work on proposing a set of data standards for the Scottish Cities project
 
 ### Useful Resources
 
