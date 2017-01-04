@@ -1,1 +1,39 @@
-_placeholder page for events information_
+Current Case ([PKC example](http://www.pkc.gov.uk/events) outlined below, but similar across local authorities):
+
+•	Events are available on websites, as above generally, including a calendar widget and search function. There is no way for the public to export this data outside of manual data entry. 
+•	Similar story for opening times of Council facilities and facilities of ALEOs – Culture PK and Live Active Leisure: No method of obtaining these in a machine-readable format outside of manual data entry
+
+Issues
+
+•	Format completely limits any reuse of data; no way to integrate into calendars, or into websites and applications.
+•	(PKC) Method of data being collected at the moment is very much ad-hoc; this brings with it considerable and with data quality issues
+
+Why?
+
+•	By improving and making this data available in a machine-readable format, it is usable for 
+•	Increased opportunity for individuals, groups and organisations to use this data to plan ahead, for example, care homes could integrate leisure facility class and event timetable into their own to better plan activities.
+•	Events timetable, in importable format (outlook?), could enable shops to plan for perceived increases in footfall due to events occurring within area, potentially boosting commerce during these periods.
+•	Export options (ical, RSS among others) would allow anyone, regardless of technical ability, to benefit from the options available.
+
+How?
+
+•	Current method of recording events data would need to change. Master events list would need to be updated continually, this would be released under an open licence, with the site’s calendar being based off of it – this means the same data is being used by the Council’s events page and by the public under an open licence - “one single source of truth”.
+•	Issues with data provided externally would need to change; perhaps through a centralised system of “reporting” events on a calendar.
+•	A wiki-esque “anyone can edit” approach might not be completely desirable, but perhaps allowing for the events team to approve community additions to the calendar might be a suitable alternative – this could be done through a standardised form, in order to ensure that information is added in a format that is 
+•	There needs to be standards and guidance laid down for every aspect of adding to events in terms of fields. This not only includes fields like event name, description, but also standardising how the date field is applied, or needing to take into account time zones when working adding times.
+
+Example
+
+•	Open Tech Calendar, a repository of tech events throughout Britain, with focus on Scotland. Users can add events, fill out a variety of fields, and map out events. Built on open source software, ([OpenACalendar](http://ican.openacalendar.org/))
+•	This calendar can be exported via ical, RSS, ATOM, Google Calendar, CSV, among other formats, generating considerable opportunities for reuse. etc
+•	Google Calendar also allows for the export of full calendars, as well as the generation of ics/ical files, although does not allow for the range of file formats offered by OTC.
+•	Outlook can also generate CSVs, among other file formats. 
+
+Share-PSI Directives
+
+•	Best Practice 17: Provide Bulk Download
+•	Best Practice 18: Provide Subsets for Large Datasets
+
+Additional Cases:
+
+•	Ian Watt/Aberdeen CC is carrying out work on bin calendar, allowing for a custom view based on individual’s bin collection days to be exported as an ical file, to integrate onto 
