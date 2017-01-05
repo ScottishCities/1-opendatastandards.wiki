@@ -41,7 +41,7 @@
 
 * Open Tech Calendar, a repository of tech events throughout Britain, with focus on Scotland. Users can add events, fill out a variety of fields, and map out events. Built on open source software, ([OpenACalendar](http://ican.openacalendar.org/))
 
-* OpenACalendar allows for it to be exported via ical, RSS, ATOM, Google Calendar, CSV, among other formats, allowing for a substantial number of opportunities for reuse, regardless of the user's technical ability and preferred platform.
+* OpenACalendar: exports as ical, RSS, ATOM, Google Calendar, CSV, among other formats, allowing for a substantial number of opportunities for reuse, regardless of the user's technical ability and preferred platform.
 
 * Google Calendar also allows for the export of full calendars, as well as the generation of ics/ical files, although does not allow for the range of file formats offered by OTC.
 
