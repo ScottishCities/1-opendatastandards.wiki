@@ -1,21 +1,23 @@
-## Current Case ([PKC example](http://www.pkc.gov.uk/events) outlined below, but similar across local authorities)
+## Current Case
 
-* Events are available on websites, as above generally, including a calendar widget and search function. There is no way for the public to export this data outside of manual data entry. 
+* Event calendars and information is a major feature of the websites of local authority, often featuring on the front page, and often including a calendar widget and search function. There is usually no way for the public to export this data outside of manual data entry. 
 
-* Similar story for opening times of Council facilities and facilities of ALEOs – Culture PK and Live Active Leisure: No method of obtaining these in a machine-readable format outside of manual data entry
+* Similar story for opening times of Council facilities and facilities (and facilities of Arm's Length Organisations for gyms, swimming pools, museums etc) No method of obtaining these in a machine-readable format outside of manual data entry.
+
+* [Perth and Kinross Council's events page](http://www.pkc.gov.uk/events) on the website is a fairly representative example of the situation at most local authorities.
 
 (Add image)
 
 ## Issues
 
-* This format, while some completely limits any reuse of data; no way to integrate into calendars, or into websites and applications.
+* While the calendar in its current form fulfils its essential function, this format limits the reuse of data; there is no way to integrate into calendars, or into websites and applications outside of manually...
 
 * (PKC) Method of data being collected at the moment is very much ad-hoc; this brings with it considerable and with data quality issues
 
 
 ## Why?
 
-* By improving and making this data available in a machine-readable format, it is usable for 
+* By improving and making this data available in a machine-readable format, the potential utility of the events calendar is massively increased.
 
 * Increased opportunity for individuals, groups and organisations to use this data to plan ahead, for example, care homes could integrate leisure facility class and event timetable into their own to better plan activities.
 
@@ -39,18 +41,11 @@
 
 * Open Tech Calendar, a repository of tech events throughout Britain, with focus on Scotland. Users can add events, fill out a variety of fields, and map out events. Built on open source software, ([OpenACalendar](http://ican.openacalendar.org/))
 
-* This calendar can be exported via ical, RSS, ATOM, Google Calendar, CSV, among other formats, generating considerable opportunities for reuse. etc
+* OpenACalendar allows for it to be exported via ical, RSS, ATOM, Google Calendar, CSV, among other formats, allowing for a substantial number of opportunities for reuse, regardless of the user's technical ability and preferred platform.
 
 * Google Calendar also allows for the export of full calendars, as well as the generation of ics/ical files, although does not allow for the range of file formats offered by OTC.
 
-* Outlook can also generate CSVs, among other file formats. 
-
-
-## Share-PSI Directives
-
-* Best Practice 17: Provide Bulk Download
-
-* Best Practice 18: Provide Subsets for Large Datasets
+* Microsoft outlook can generate calendars in the CSV format.
 
 
 ## Additional Cases
