@@ -1,35 +1,33 @@
 ## Current Case
 
-* Released annually in February
+* Tends to be released as a static document by local authorities.
 
-* Currently takes the form of a 60-70 page PDF document, consisting of explanations of the different areas of the budget, along with tables and charts (mostly in the pie format)
-
-* Breakdown of areas of budget  throughout the document in tabular form
+* For example, in Perth and Kinross Council, the budget is currently largely published through a annually released 60-70 page PDF, consisting of explanations of the different areas of the budget, along with tables and charts (mostly in the pie format). The 
 
 * In addition, accounting data which the Scottish Government uses from Local Authorities is currently collected in an inefficient, time-consuming manner, and sometimes isn’t made publicly available by local authorities (check?)
 
 
 ## Issues
 
-* Data is difficult to pull from PDFs in a reliable, timely manner – thus making it unsuitable as open data in its current form.
+* Data is difficult to pull from a PDF, which makes it unsuitable as open data in its current form.
 
-* No widely recognised metadata format adhered to in the presentation of this budget data.
+* The current form of publication of budgetary data means that it is largely inaccessible to much of the population outside of indirect exposure (through the media, for example).
 
 
 ## Why?
 
-* Council budget, and breakdown, is of perpetual interest to public – would further the transparency credentials of the organisation, while also allowing for easier understanding of how the budget was broken down.
+* Local Authority budgets are of perpetual interest to public – taking an open approach to the publication of this data would further the transparency credentials of the organisation, while also allowing for easier understanding of how the budget was broken down.
 
 * Current format does not allow for easy access and exploration by public – acts as a barrier to accessing and understanding Council spending, unless he individual is willing to spend considerable time.
 
-* Possibility of reuse of the data in visualisations and analysis to enhance utility and understanding, in PKC for example, bubbletree (built with D3.js library) created as one-off to coincide with budget consultation could very easily become an annual exercise if the data complied with the outlined standards. Using tabular budget data, relatively easy to carry this out; a basic version would be relatively easy to create from either a json or html file
+* This would present the possibility of reuse of the data in visualisations and analysis. In Perth and Kinross Council, a visualisation created using the D3.js library, has been used to coincide with annual budget consultation as a visual aid. Using tabular budget data, this would be relatively easy to repeat.
 
 
 ## How?
 
-* Machine readable format, with clear metadata explaining each field.  This metadata should follow Share PSI 2.0 guidance on the matter to ensure that (expand)
+* Use CSV, JSON, or another machine-readable format, with clear metadata explaining each field. Metadata should follow a clear standard.
 
-* URIs –consistent across local authorities, although this could be hampered by differing organisational structures and reporting methods.
+* URIs –consistent across local authorities, although this could be hampered by differing organisational structures and reporting methods. There is a potential issue of different local authorties structuring their budgets differently, 
 
 
 ## Example
