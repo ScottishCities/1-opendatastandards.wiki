@@ -5,7 +5,7 @@
 * In addition, accounting data which the Scottish Government uses from Local Authorities is currently collected in an inefficient, time-consuming manner, and sometimes isn’t made publicly available by local authorities
 
 
-## Issues with current 
+## Issues with current arrangement
 
 * Data is difficult to pull from a PDF, which makes it unsuitable as open data in its current form. Even before considering programmatic access or reuse in apps, it makes copying the data difficult as it is not in a clear, tabular format.
 
@@ -23,6 +23,8 @@
 ## How?
 
 * Use CSV, JSON, or another machine-readable format, with clear metadata explaining each field. Metadata should follow a clear standard.
+
+* Release alongside descriptive metadata which provides context for the fields and budgetary arrangements listed.
 
 
 ## Potential Issues
