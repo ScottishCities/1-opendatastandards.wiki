@@ -6,7 +6,8 @@
 
 * [Perth and Kinross Council's events page](http://www.pkc.gov.uk/events) on the website is a fairly representative example of the situation at most local authorities.
 
-(Add image)
+<img src="https://raw.githubusercontent.com/ScottishCities/1-opendatastandards/master/media/pkc-events.png" alt="PKC Events" width="525" height="400">
+
 
 ## Issues
 
