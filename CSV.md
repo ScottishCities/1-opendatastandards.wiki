@@ -1,6 +1,6 @@
 CSV (Comma-Delimited Values) is a popular format for data publication, particularly tabular data.
 
-CSV can be interpreted as tabular data, while an Excel file (XLS or XLSX) is a binary (non-text) file. Because of this, it can both be interpreted and edited using a text editor (like Notepad), as well as through a programme for tabular data (such as MS Excel) In a text format, values from a CSV are represented like this:
+CSV is a text file that can be interpreted as tabular data, while an Excel file (XLS or XLSX) is a binary (non-text) file. Because of this, it can both be interpreted and edited using a text editor (like Notepad), as well as through a programme for tabular data (such as MS Excel) In a text editor, values from a CSV are represented like this:
 
 
     Title1,Title2,Title3
@@ -8,13 +8,13 @@ CSV can be interpreted as tabular data, while an Excel file (XLS or XLSX) is a b
     example1,example2,example3
 
 
-Commas represent a separation between cells in a row, while line breaks represent a separation between rows. The same data, in a tabular format, would be presented as such:
+Commas represent a separation between cells in a row, while line breaks represent a separation between rows. The same data, in program for tabular data, would be presented as such:
 
     |Title1|Title2|Title3|
     |one|two|three|
     |example1|example2|example3|
 
-(Note: check if there's a better way to represent table in Markdown!)
+    Note: check if there's a better way to represent a table in Markdown!
 
 ## Guidance for preparing CSVs (WIP)
 
