@@ -11,9 +11,7 @@
 
 ## Issues
 
-* While the calendar in its current form fulfils its essential function, this format limits the reuse of data; there is no way to integrate into calendars, or into websites and applications outside of manually...
-
-* (PKC) Method of data being collected at the moment is very much ad-hoc; this brings with it considerable and with data quality issues
+* While the calendar in its current form fulfils its essential function of viewing upcoming events, this format limits the reuse of data; there is no way to integrate into calendars, or into websites and applications outside of manual methods.
 
 
 ## Why?
@@ -38,13 +36,17 @@
 * There needs to be standards and guidance laid down for every aspect of adding to events in terms of fields. This not only includes fields like event name, description, but also standardising how the date field is applied, or needing to take into account time zones when working adding times.
 
 
+## Potential Issues
+
+* Methods of data collection for adding events varies across local authorities. In Perth and Kinross, level of detail and information provided can vary considerably from entry to entry. Because of this, changes to how events are submitted and recorded will need to be considered along with any solution like this to ensure that the data is of a consistent quality.
+
 ## Example
 
 * Open Tech Calendar, a repository of tech events throughout Britain, with focus on Scotland. Users can add events, fill out a variety of fields, and map out events. Built on open source software, ([OpenACalendar](http://ican.openacalendar.org/))
 
 * OpenACalendar: exports as ical, RSS, ATOM, Google Calendar, CSV, among other formats, allowing for a substantial number of opportunities for reuse, regardless of the user's technical ability and preferred platform.
 
-* Google Calendar also allows for the export of full calendars, as well as the generation of ics/ical files, although does not allow for the range of file formats offered by OTC.
+* Google Calendar also allows for the export of full calendars, as well as the generation of ics/ical files, although does not allow for the range of file formats offered by, for example, the Open Tech Calendar.
 
 * Microsoft outlook can generate calendars in the CSV format.
 
