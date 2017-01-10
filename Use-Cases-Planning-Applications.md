@@ -1,11 +1,10 @@
-
 ## Current case
 
 * Uses proprietary system (PKC: Idox Public Access to view planning applications) This allows for data to be searched for based on a number of criteria, as well views such as last week/month’s applications and decisions to be viewed – mapped via corporate GIS.
 
-* Documentation linked to planning makes up much of the files scraped from the website – PDFs of scanned planning documents
+* Documentation linked to planning makes up much of the files scraped from the website – PDFs of scanned planning documents.
 
-* PKC spatial data specifically related to Wind Turbine applications is currently present on proof-of-concept spatial data portal
+* PKC spatial data specifically related to Wind Turbine applications is currently present on proof-of-concept spatial data portal.
 
 
 ## Issues:
@@ -21,11 +20,9 @@
 
 * There is considerable public interest in planning applications, making it a potential priority for publication as open data.
 
-* Would allow for reuse by public in custom views in a way that is currently difficult and would require considerable manual data entry. For example, analysis of planning permissions in one geography over a period of time is currently difficult from a data extraction viewpoint, but would be relatively easy if it existed as up-to-date CSV with clear metadata
+* Would allow for reuse by public in custom views in a way that is currently difficult and would require considerable manual data entry. For example, analysis of planning permissions in one geography over a period of time is currently difficult from a data extraction viewpoint, but would be relatively easy if it existed as up-to-date CSV with clear metadata.
 
-* Current method of viewing is limited in terms of scope for reuse
-
-* Potential for “apps and maps” to be powered by planning data from here and elsewhere, among them 
+* Current method of viewing planning applications accomplishes it's main goal, but limits reuse. There is the potential for “apps and maps” to be powered by planning data from here and elsewhere, among them 
 
 
 ## How?
