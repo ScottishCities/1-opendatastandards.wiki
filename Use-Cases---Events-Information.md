@@ -48,9 +48,9 @@
 
 * Google Calendar also allows for the export of full calendars, as well as the generation of ics/ical files, although does not allow for the range of file formats offered by, for example, the Open Tech Calendar.
 
-* Microsoft outlook can generate calendars in the CSV format.
+* Microsoft Outlook can generate calendars in the CSV format.
 
 
 ## Additional Cases
 
-* Aberdeen CC is carrying out work on bin calendar, allowing for a custom view based on individual’s bin collection days to be exported as an ical file, to integrate onto 
+* Aberdeen CC is carrying out work on a bin calendar, allowing for a custom view based on individual’s bin collection days to be exported as an ical file, to integrate onto the customer's own calendars. This would allow, for example, reminders to be set on a PC, tablet or phone.
