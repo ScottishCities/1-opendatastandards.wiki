@@ -50,7 +50,4 @@
 
 * Microsoft Outlook can generate calendars in the CSV format.
 
-
-## Additional Cases
-
-* Aberdeen CC is carrying out work on a bin calendar, allowing for a custom view based on individual’s bin collection days to be exported as an ical file, to integrate onto the customer's own calendars. This would allow, for example, reminders to be set on a PC, tablet or phone.
+* Aberdeen CC is carrying out work on a bin calendar, allowing for a customer’s bin collection schedule to be exported as an ical file. This would allow, for example, reminders to be set on the customer's PC, tablet or phone.
