@@ -1,5 +1,3 @@
-# CSV
-
 CSV (Comma-Delimited Values) is a popular format for data publication, particularly tabular data.
 
 CSV can be interpreted as tabular data, while an Excel file (XLS or XLSX) is a binary (non-text) file. Because of this, it can both be interpreted and edited using a text editor (like Notepad), as well as through a programme for tabular data (such as MS Excel) In a text format, values from a CSV are represented like this:
