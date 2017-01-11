@@ -33,7 +33,7 @@
 
 * A wiki-esque “anyone can edit” approach might not be completely desirable, but perhaps allowing for the events team to approve community additions to the calendar might be a suitable alternative – this could be done through a standardised form, in order to ensure that information is added in a consistent manner.
 
-* There needs to be standards and guidance laid down for every aspect of adding to events in terms of fields. This not only includes fields like event name, description, but also standardising how the date field is applied, or needing to take into account time zones when working adding times.
+* There needs to be standard definitions in place for the fields of these events files, and guidance in place for using them. This not only includes fields like event name, description, but also standardising how the date field is applied, or needing to take into account time zones.
 
 
 ## Potential Issues
