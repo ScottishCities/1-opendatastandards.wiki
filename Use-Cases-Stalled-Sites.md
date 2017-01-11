@@ -10,8 +10,9 @@
 
 ## Why?
 
-* Potential for data used in this to be combined with other data relating to an area: bringing across a wider understanding of challenges facing areas, and whether vacant land/property could play a role in alleviating a requirement instead of lying vacant
+* Potential for data used in this to be combined with other data relating to an area: bringing across a wider understanding of challenges facing areas, and whether vacant land/property could play a role in alleviating a requirement instead of lying vacant.
 
+* In light of the Community Empowerment Act 2015: (Add section about asset transfer)
 
 ## How?
 
@@ -19,7 +20,8 @@
 
 * Release said data, as well as interactive map with details on property: size, suitability for particular uses.
 
-* Would need to ensure that data is easy to reuse, some obstacles. E.g. PKC spatial data is currently not in Latitude and Longitude, but instead in British National Grid (check?)
+* Would need to ensure that data is easy to reuse, some obstacles. For example, point data should be presented as latitude and longitude, but sometimes will be found in British National Grid instead.
+
 
 ## Example
 
