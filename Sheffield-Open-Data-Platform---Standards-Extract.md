@@ -8,7 +8,8 @@ http://legsb.i-network.org.uk/wp-content/uploads/2013/04/LeGSB-PublishingLocal5S
 #Compliance & Certification
 Geographical Information	Publication is facilitated to comply with INSPIRE Standards
 
-#Information Security	Conformance to a recognised standard such as ISO/IEC 27001 Information Security Management standards.
+#Information Security
+Conformance to a recognised standard such as ISO/IEC 27001 Information Security Management standards.
 
 #Conformance to process standards	The system/vendor MUST conform to ITIL standards for product development, test and release management. This includes full version control of software and releases. The vendor MUST demonstrate/evidence its conformance through 3rd party certification (e.g. certification to BS ISO/IEC 20000-1:2011 or some other means).
 Conformance to interoperability standards	The system MUST be able to load data from other systems via an appropriate methods and it MUST be able to interpret the data that has been exchanged with other systems. E.g. Open API, FIWARE, Web Services, XML, SOAP
