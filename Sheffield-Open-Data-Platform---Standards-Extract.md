@@ -11,7 +11,8 @@ Geographical Information	Publication is facilitated to comply with INSPIRE Stand
 #Information Security
 Conformance to a recognised standard such as ISO/IEC 27001 Information Security Management standards.
 
-#Conformance to process standards	The system/vendor MUST conform to ITIL standards for product development, test and release management. This includes full version control of software and releases. The vendor MUST demonstrate/evidence its conformance through 3rd party certification (e.g. certification to BS ISO/IEC 20000-1:2011 or some other means).
+#Conformance to process standards
+The system/vendor MUST conform to ITIL standards for product development, test and release management. This includes full version control of software and releases. The vendor MUST demonstrate/evidence its conformance through 3rd party certification (e.g. certification to BS ISO/IEC 20000-1:2011 or some other means).
 Conformance to interoperability standards	The system MUST be able to load data from other systems via an appropriate methods and it MUST be able to interpret the data that has been exchanged with other systems. E.g. Open API, FIWARE, Web Services, XML, SOAP
 Conformance to data standards	The system MUST integrate with corporate master data sets such as address data and customer data, and with corporate metadata standards, ensuring these data sets are enriched and not duplicated or degraded (e.g. LLPG UPRN, Customer Services Customer ID, NHS No etc.)
 Conformance to secure deployment standards	The system MUST comply with appropriate and secure development standards for coding, testing and deployment. Standards should be independently assured in line with UK GOV cloud security principles
