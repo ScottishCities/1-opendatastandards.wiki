@@ -10,11 +10,7 @@ CSV is a text file that can be interpreted as tabular data, while an Excel file 
 
 Commas represent a separation between cells in a row, while line breaks represent a separation between rows. The same data, in program for tabular data, would be presented as such:
 
-    |Title1|Title2|Title3|
-    |one|two|three|
-    |example1|example2|example3|
-
-    Note: check if there's a better way to represent a table in Markdown!
+![Image of a table](https://github.com/ScottishCities/1-opendatastandards/blob/master/media/Table%20Capture.PNG?raw=true)
 
 ## Guidance for preparing CSVs (WIP)
 
