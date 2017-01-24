@@ -27,7 +27,7 @@ Commas represent a separation between cells in a row, while line breaks represen
 ### Keep in Mind
 
 - Unlike an Excel file, CSVs do not support formulae and any other additional cell, row or column formatting. All that can be interpreted from such a file is plain text, separations between cells (through a comma in a text editor), or separations between rows (denoted by a line break in a text editor).
-- CSV should be encoded in [unicode](http://www.unicode.org/faq/basic_q.html), specifically UTF-8.
+- CSV should be encoded in [unicode](http://www.unicode.org/faq/basic_q.html), specifically UTF-8. This should prevent any issues with characters not being represented properly for the end user.
 - Another similar format that is used is TSV (Tab-separated values), which is similar to CSV, except that tab spaces are used to separate cells, rather than commas.
 - CSVs are ideal for storing larger datasets due to their compact filesize. An example of this is NHS Scotland (ISD)&#39;s monthly publication of prescription data. This is an incredibly detailed dataset, consisting on hundreds of thousands of rows of data down to the level of individual GP practices and prescriptions across Scotland. Storing it as a CSV cuts down on the size of the file substantially, making moving and manipulating it more manageable.
 - Can be opened and manipulated as a text file as well as through software for viewing and manipulating tabular data.
