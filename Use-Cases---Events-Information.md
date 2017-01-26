@@ -8,6 +8,7 @@
 
 <img src="https://raw.githubusercontent.com/ScottishCities/1-opendatastandards/master/media/pkc-events.png" alt="PKC Events" width="525" height="400">
 
+The system behind the [Events Page](http://www.aberdeencity.gov.uk/xev_Event.asp) on Aberdeen City Council website was build on a data model which allowed sharing of events between systems / organisations.
 
 ## Issues
 
