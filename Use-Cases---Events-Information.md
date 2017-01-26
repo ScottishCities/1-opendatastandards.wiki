@@ -8,10 +8,6 @@
 
 <img src="https://raw.githubusercontent.com/ScottishCities/1-opendatastandards/master/media/pkc-events.png" alt="PKC Events" width="525" height="400">
 
-The system behind the [Events Page](http://www.aberdeencity.gov.uk/xev_Event.asp) on Aberdeen City Council website was build on a data model which allowed sharing of events between systems / organisations.
-
-The [Household Waste Collection Calendar](http://www.aberdeencity.gov.uk/Services/WasteCollection/FindCalendar.aspx) on Aberdeen City Council's website allows citizens to enter a postcode and house number and generate a personalised waste collection calendar which can them be downloaded as an [iCal ICS calendar file](https://en.wikipedia.org/wiki/ICalendar). 
-
 ## Issues
 
 * While the calendar in its current form fulfils its essential function of viewing upcoming events, this format limits the reuse of data; there is no way to integrate into calendars, or into websites and applications outside of manual methods.
@@ -53,4 +49,6 @@ The [Household Waste Collection Calendar](http://www.aberdeencity.gov.uk/Service
 
 * Microsoft Outlook can generate calendars in the CSV format.
 
-* Aberdeen CC is carrying out work on a bin calendar, allowing for a customer’s bin collection schedule to be exported as an ical file. This would allow, for example, reminders to be set on the customer's PC, tablet or phone.
+* The system behind the [Events Page](http://www.aberdeencity.gov.uk/xev_Event.asp) on Aberdeen City Council website was build on a data model which allowed sharing of events between systems / organisations.
+
+* The [Household Waste Collection Calendar](http://www.aberdeencity.gov.uk/Services/WasteCollection/FindCalendar.aspx) on Aberdeen City Council's website allows citizens to enter a postcode and house number and generate a personalised waste collection calendar which can them be downloaded as an [iCal ICS calendar file](https://en.wikipedia.org/wiki/ICalendar). This allows, for example, reminders to be set on the customer's PC, tablet or phone.
