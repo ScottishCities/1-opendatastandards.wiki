@@ -24,18 +24,16 @@ Commas represent a separation between cells in a row, while line breaks represen
 
     Note: I'm not 100% sure if this fell within the remit of being a "practical guide", or if it was getting a tad too detailed at this stage. I've put both of these down as I imagine they'll be two of the most common current methods used by local authorities to access tabular data, but this could get to be incredibly long.
 
-### Keep in Mind
+### More about CSVs
 
 - Unlike an Excel file, CSVs do not support formulae and any other additional cell, row or column formatting. All that can be interpreted from such a file is plain text, separations between cells (through a comma in a text editor), or separations between rows (denoted by a line break in a text editor).
 - CSV should be encoded in [unicode](http://www.unicode.org/faq/basic_q.html), specifically UTF-8. This should prevent any issues with characters not being represented properly for the end user.
-- Another similar format that is used is TSV (Tab-separated values), which is similar to CSV, except that tab spaces are used to denote separate cells, rather than commas.
-- CSVs are ideal for storing larger datasets due to their compact filesize. An example of this is NHS Scotland (ISD)&#39;s monthly publication of prescription data. This is an incredibly detailed dataset, consisting on hundreds of thousands of rows of data down to the level of individual GP practices and prescriptions across Scotland. Storing it as a CSV cuts down on the size of the file substantially, making moving and manipulating it more manageable.
-- Can be opened and manipulated as a text file as well as through software for viewing and manipulating tabular data.
-- CSV can be used for spatial data.
+- CSVs are often used for storing larger datasets due to their compact filesize. An example of this is NHS Scotland (ISD)&#39;s monthly publication of prescription data. This is an incredibly detailed dataset, consisting on hundreds of thousands of rows of data down to the level of individual GP practices and prescriptions across Scotland. Storing it as a CSV cuts down on the size of the file substantially, making moving and manipulating it more manageable.
+- CSVs can be opened and manipulated as a text file as well as through software for viewing and manipulating tabular data.
 
 ## More CSV Guidance and Tools
 
-The World Wide Web Consortium (W3C) guide for [CSV on the Web](https://www.w3.org/TR/tabular-data-primer/) is a comprehensive guide to publishing data in this format, including matters of metadata.
+The World Wide Web Consortium (W3C) guide for [CSV on the Web](https://www.w3.org/TR/tabular-data-primer/) is a comprehensive guide to publishing data in this format.
 
 [CSVLint](https://csvlint.io/) – An online tool for identifying potential issues with uploaded CSVs, provided by the Open Data Institute. This will flag up both major issues and potential warnings related to formatting/syntax.
 
