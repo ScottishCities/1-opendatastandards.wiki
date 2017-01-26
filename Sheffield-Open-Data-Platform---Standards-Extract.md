@@ -5,6 +5,16 @@ http://www.local.gov.uk/practitioners-guides-to-publishing-data
 A More technical guide:
 http://legsb.i-network.org.uk/wp-content/uploads/2013/04/LeGSB-PublishingLocal5StarData-Rev4.pdf 
 
+This includes guidance on:
+The type of data to publish  e.g. procurement spend
+How to classify the data published e.g. social housing value banding
+
+Schema e.g.s 
+such as date "A date in the format dd/mm/yyyy"
+https://github.com/esd-org-uk/schemas/tree/master/SeniorSalaryCount
+
+It does not look like there is a metadata stipulation other than that it is needed.  
+
 #Compliance & Certification
 Geographical Information	Publication is facilitated to comply with INSPIRE Standards
 
