@@ -34,10 +34,13 @@
 
 * There needs to be standard definitions in place for the fields of these events files, and guidance in place for using them. This not only includes fields like event name, description, but also standardising how the date field is applied, or needing to take into account time zones.
 
-
 ## Potential Issues
 
 * Methods of data collection for adding events varies across local authorities. In Perth and Kinross, level of detail and information provided can vary considerably from entry to entry. Because of this, changes to how events are submitted and recorded will need to be considered along with any solution like this to ensure that the data is of a consistent quality.
+
+## Data Standards Guidance
+
+* Dates and Times - https://www.w3.org/TR/2015/REC-tabular-data-model-20151217/#formats-for-dates-and-times
 
 ## Example
 
