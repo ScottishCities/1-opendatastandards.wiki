@@ -24,7 +24,11 @@
 
 * Use CSV, JSON, or another machine-readable format, with clear metadata explaining each field. Metadata should follow a clear standard.
 
+* Run CSVs through CSVLint for validation, this will check for common issues in CSV formatting. https://csvlint.io/
+
 * Release alongside descriptive metadata which provides context for the fields and budgetary arrangements listed.
+
+* Consider creating a visualisation using the budget data, both as an example of using the data in applications, and as a way of making the data more accessible: https://github.com/okfn/bubbletree
 
 
 ## Potential Issues
