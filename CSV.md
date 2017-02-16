@@ -15,6 +15,19 @@ Commas represent a separation between cells in a row, while line breaks represen
 | one      | two      | three    |
 | example1 | example2 | example3 |
 
+Fields containing commas, line breaks, and double quotes are represented by wrapping the relevant text in double quotes, for example:
+
+    Title1,Title2,Title3
+    "one, one","two, two","three, three"
+    example1,example2,example3
+
+Should appear as:
+
+| Table1   | Table2   | Table3   |
+|----------|----------|----------|
+| one, one      | two, two      | three, three    |
+| example1 | example2 | example3 |
+
 ## Guidance for preparing CSVs (WIP)
 
 ### Generating a CSV from an existing Excel file / Creating a CSV in Excel
