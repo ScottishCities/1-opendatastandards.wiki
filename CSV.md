@@ -36,11 +36,14 @@ Should appear as:
 
 * Externally provide descriptions for the field names. This could, for example, be in a separate CSV.
 
-* 
 
 ### Generating a CSV from an existing Excel file / Creating a CSV in Excel
 
 In a similar fashion to 
+
+#### Converting an Excel file to CSV through csvkit
+
+The use of csvkit, a command line-based set of tools for converting and cleaning xlsx files into CSVs, allows for bulk conversions without the need to open individual files and saving them again within Excel itself.
 
 ### Generating a CSV from an MS Access Database
 
@@ -62,4 +65,6 @@ The World Wide Web Consortium (W3C) guide for [CSV on the Web](https://www.w3.or
 [CSVLint](https://csvlint.io/) – An online tool for identifying potential issues with uploaded CSVs, provided by the Open Data Institute. This will flag up both major issues and potential warnings related to formatting/syntax.
 
 [CSVEngine](http://data.wu.ac.at/csvengine/) – A Work-in-Progress collection of tools and services for processing and enriching CSV files, created by the Vienna University of Economics and Business.
+
+[csvkit](http://csvkit.readthedocs.io/en/latest/) - A suite of command line tools for converting files to CSV, and working with CSVs.
 
