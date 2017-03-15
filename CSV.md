@@ -30,9 +30,17 @@ Should appear as:
 
 ## Guidance for preparing CSVs (WIP)
 
+* Be encoded in [Unicode](http://www.unicode.org/standard/WhatIsUnicode.html), specifically UTF-8. This ensures that characters will be displayed correctly, even if non-Latin characters are featured. The guidance below details a few measures to ensure this, while CSVLint should detect if a different character set is used.
+
+* Ensure that the top row consists of column headers/field names.
+
+* Externally provide descriptions for the field names. This could, for example, be in a separate CSV.
+
+* 
+
 ### Generating a CSV from an existing Excel file / Creating a CSV in Excel
 
-(To be added)
+In a similar fashion to 
 
 ### Generating a CSV from an MS Access Database
 
@@ -53,5 +61,5 @@ The World Wide Web Consortium (W3C) guide for [CSV on the Web](https://www.w3.or
 
 [CSVLint](https://csvlint.io/) – An online tool for identifying potential issues with uploaded CSVs, provided by the Open Data Institute. This will flag up both major issues and potential warnings related to formatting/syntax.
 
-[CSVEngine](http://data.wu.ac.at/csvengine/) – A Work-in-Progress collection of tools and services for processing and enriching CSV files.
+[CSVEngine](http://data.wu.ac.at/csvengine/) – A Work-in-Progress collection of tools and services for processing and enriching CSV files, created by the Vienna University of Economics and Business.
 
