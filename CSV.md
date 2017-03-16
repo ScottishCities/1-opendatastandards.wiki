@@ -66,5 +66,5 @@ The World Wide Web Consortium (W3C) guide for [CSV on the Web](https://www.w3.or
 
 [CSVEngine](http://data.wu.ac.at/csvengine/) – A Work-in-Progress collection of tools and services for processing and enriching CSV files, created by the Vienna University of Economics and Business.
 
-[csvkit](http://csvkit.readthedocs.io/en/latest/) - A suite of command line tools for converting files to CSV, and working with CSVs.
+[csvkit](http://csvkit.readthedocs.io/en/latest/) - A suite of command line tools/Python module for converting files to CSV, and working with CSVs.
 
