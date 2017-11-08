@@ -1,7 +1,7 @@
 # Scotland's 8th City - the Smart City
 ## Open Data Standards
 
-Resources documenting the development/acceptance of standards for sharing data between Scotland's cities. 
+Resources documenting the development/acceptance of standards for sharing data between Scotland's cities.  The cities have agreed they will adopt and adapt existing standards wherever possible. 
 
 This repository wiki will hold the public work from the Open Data Standards Work Package of the Open Data Project. 
 
@@ -12,9 +12,12 @@ This repository wiki will hold the public work from the Open Data Standards Work
     Use cases will be developed along with user stories that will inform the standards selected.
 
 ### Standards
+
 * Discovery Metadata
 * Descriptive Metadata
-* Formats
+* Data Formats
+* Data Schemas
+* API Standards & Documentation
 
 
 
