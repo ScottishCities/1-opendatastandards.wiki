@@ -13,10 +13,10 @@ This repository wiki will hold the public work from the Open Data Standards Work
 
 ### Standards
 
-* Discovery Metadata
+* [[Discovery Metadata|DiscoveryMetadata]]
 * Descriptive Metadata
-* Data Formats
-* Data Schemas
+* [[Data Formats|DataFormats]]
+* [[Data Schemas|DataSchemas]]
 * API Standards & Documentation
 
 
