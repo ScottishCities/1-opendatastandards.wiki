@@ -29,7 +29,7 @@ Wherever possible the cities will re-use or reference existing schemas, though t
 ## Population
 
 ## Public Sector
-* [Open Data Institute - Publishing election data](https://docs.google.com/document/d/1gyPpfod0eGzzutyZuak_xe5ZcY8hcWzH3onTScBoTPU/edit#) (Includes a simple conceptual model - more detailed schema referred to)
+* [Open Data Institute - Election Data Tables](https://github.com/theodi/election-data-format/blob/gh-pages/tables/index.md)
 
 ## Regional
 
