@@ -36,3 +36,4 @@ Wherever possible the cities will re-use or reference existing schemas, though t
 
 ## Transport
 * [FiWare Parking](http://fiware-datamodels.readthedocs.io/en/latest/Parking/doc/introduction/index.html)
+* [FiWare Transportation](http://fiware-datamodels.readthedocs.io/en/latest/Transportation/doc/introduction/index.html) (Designed to be as generic as possible - working with public, private, municipal vehicles)
