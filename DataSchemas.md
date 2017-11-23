@@ -6,8 +6,7 @@ Wherever possible the cities will re-use or reference existing schemas, though t
 ## Culture and Sports
 
 ## Economy and Finance
-
-## Education
+* [Open Contracting Data Standard (Procurement Data)](http://standard.open-contracting.org/latest/en/) (Scottish Government has committed to publishing procurement data compatible with the OCDS' schema by the end of 2019)
 
 ## Education
 
@@ -36,3 +35,4 @@ Wherever possible the cities will re-use or reference existing schemas, though t
 ## Science and Technology
 
 ## Transport
+* [FiWare Parking](http://fiware-datamodels.readthedocs.io/en/latest/Parking/doc/introduction/index.html)
