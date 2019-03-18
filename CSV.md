@@ -68,3 +68,5 @@ The World Wide Web Consortium (W3C) guide for [CSV on the Web](https://www.w3.or
 
 [csvkit](http://csvkit.readthedocs.io/en/latest/) - A suite of command line tools/Python module for converting files to CSV, and working with CSVs.
 
+[Data Curator](https://theodi.org.au/services/data-curator/) - By ODI Australia, "Data Curator is a simple desktop CSV editor to help describe, validate and share usable open data". Desktop App for Windows and MacOS.
+
